@@ -5,4 +5,4 @@
 ![vegleges](https://github.com/szeidlattila/urbantycoon/assets/96705210/4ee5f359-f4cb-40fb-8aee-3e1cb831da89)
 
 ## Megjegyzések
-- Az UML-hez tartozó implementációs ötletek megtekinthetőek a [Modellezési jegyzetek](https://github.com/szofttech-c-2023/group-04/urbantycoon/-/wikis/Modellez%C3%A9si%20jegyzetek) című oldalon.
+- Az UML-hez tartozó implementációs ötletek megtekinthetőek a [Modellezési jegyzetek](https://github.com/szeidlattila/urbantycoon/wiki/Modellezési-jegyzetek) című oldalon.
