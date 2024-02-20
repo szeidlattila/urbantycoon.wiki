@@ -1,4 +1,4 @@
 - [Képernyőképek a játékról](https://github.com/szeidlattila/urbantycoon/wiki/Képernyőképek-a-játékról)
 - [Osztálydiagram](https://github.com/szeidlattila/urbantycoon/wiki/Osztálydiagram)
-- [Use case diagram](https://github.com/szeidlattila/urbantycoon/wiki/User-case-diagram)
+- [Use case diagram](https://github.com/szeidlattila/urbantycoon/wiki/Use-case-diagram)
 - [User story](https://github.com/szeidlattila/urbantycoon/wiki/User-story)
