@@ -1,4 +1,3 @@
-# Modellezési jegyzetek
 ## Megjegyzések
 - Az alábbi jegyzet **nem minősül dokumentációnak**, csupán implementációs ötleteket tartalmaz, az [UML](https://github.com/szeidlattila/urbantycoon/wiki/Osztálydiagram) alapján.
 
