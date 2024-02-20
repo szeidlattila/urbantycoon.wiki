@@ -1,4 +1,4 @@
-- [Képernyőképek a játékról](https://github.com/szofttech-c-2023/group-04/urbantycoon/-/wikis/K%C3%A9perny%C5%91k%C3%A9pek%20a%20j%C3%A1t%C3%A9kr%C3%B3l)
-- [Osztálydiagram](https://github.com/szofttech-c-2023/group-04/urbantycoon/-/wikis/Oszt%C3%A1lydiagram%20)
-- [Use case diagram](https://github.com/szofttech-c-2023/group-04/urbantycoon/-/wikis/Use%20Case%20diagram)
-- [User story](https://github.com/szofttech-c-2023/group-04/urbantycoon/-/wikis/User%20story)
+- [Képernyőképek a játékról](https://github.com/szeidlattila/urbantycoon/wiki/Képernyőképek-a-játékról)
+- [Osztálydiagram](https://github.com/szeidlattila/urbantycoon/wiki/Osztálydiagram)
+- [Use case diagram](https://github.com/szeidlattila/urbantycoon/wiki/User-case-diagram)
+- [User story](https://github.com/szeidlattila/urbantycoon/wiki/User-story)
