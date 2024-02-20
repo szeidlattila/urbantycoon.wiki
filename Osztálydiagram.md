@@ -1,4 +1,3 @@
-# Osztálydiagram
 ## Implementálás előtt
 ![uml2 0](https://github.com/szeidlattila/urbantycoon/assets/96705210/6c09abd9-e646-4e0d-94a3-1c32a9532469)
 
